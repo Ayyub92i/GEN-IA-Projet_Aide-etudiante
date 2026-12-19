@@ -1,0 +1,23 @@
+{
+  "_instruction": "Bourse : valeurs OFFICIELLES (service-public.gouv.fr F12214, vérifié le 10/04/2026, année 2026-2027). Aide au logement : plafonds de loyer = barème CAF au 1er octobre 2025 (relevés via caf.fr et sites secondaires) ; paramètres de participation = CALIBRAGE APPROXIMATIF sur des exemples chiffrés non officiels (calcunet.fr, lessentieldeleco.fr). À re-vérifier avec le simulateur CAF avant de conclure.",
+  "_statut_bourse": "VERIFIE",
+  "_statut_apl": "SIMPLIFIE_NON_OFFICIEL",
+  "_source_bourse": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12214",
+  "_source_apl": "https://caf.fr/professionnels/offres-et-services/accompagnement-des-allocataires/bareme-aides-au-logement",
+  "_date": "2026-12-12",
+  "bourse_mois_versement": 10,
+  "bourse_annuelle": {"0bis": 1454, "1": 2163, "2": 3071, "3": 3828, "4": 4587, "5": 5212, "6": 5506, "7": 6335},
+  "bourse_outre_mer_majoration_annuelle": 300,
+  "apl": {
+    "plafond_loyer": {
+      "1": {"seul": 333.14, "couple": 401.78, "colocation": 249.86},
+      "2": {"seul": 290.34, "couple": 355.38, "colocation": 217.76},
+      "3": {"seul": 272.12, "couple": 329.88, "colocation": 204.09}
+    },
+    "charges_forfait": 60.59,
+    "p0": 115,
+    "taux": 0.17,
+    "seuil_mensuel": 0,
+    "ressources_forfaitaires_etudiant": 0
+  }
+}

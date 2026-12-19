@@ -1,0 +1,6 @@
+numpy
+requests
+beautifulsoup4
+anthropic            # client LLM (ou adapter src/llm.py à un autre fournisseur)
+sentence-transformers  # optionnel : embeddings multilingues (sinon backend 'hash')
+pytest
